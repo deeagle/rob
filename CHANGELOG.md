@@ -1,5 +1,7 @@
 # Semantic Versioning Changelog
 
+## [1.3.9](https://github.com/deeagle/rob/compare/v1.3.8...v1.3.9) (2026-11-30)
+
 ## [1.3.8](https://github.com/deeagle/rob/compare/v1.3.7...v1.3.8) (2026-11-09)
 
 ## [1.3.7](https://github.com/deeagle/rob/compare/v1.3.6...v1.3.7) (2026-10-26)
